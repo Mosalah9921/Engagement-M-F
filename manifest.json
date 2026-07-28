@@ -1,0 +1,25 @@
+{
+    "name": "Mahmoud & Fatma Engagement",
+    "short_name": "M&F Wedding",
+    "description": "Engagement invitation for Mahmoud & Fatma - Save the Date: 14.08.2026",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#FAF7F0",
+    "theme_color": "#A65236",
+    "orientation": "portrait",
+    "lang": "ar",
+    "dir": "rtl",
+    "icons": [
+        {
+            "src": "assets/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "assets/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
